@@ -1,1 +1,4 @@
 @import "tailwindcss";
+body {
+  background-color: #FFFBEA; /* soft cheerful yellow */
+}
